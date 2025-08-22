@@ -102,6 +102,6 @@ Analysis of customer behavior, retention, and lifetime value for an **e-commerce
 ## ⚙️ Technical Details
 - **Database:** PostgreSQL  
 - **Tools:** DBeaver, pgAdmin  
-- **Visualization:** Power BI / Excel / Matplotlib  
+- **Visualization:** ChatGPT 
 
 ---
